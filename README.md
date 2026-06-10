@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Supplies Requisition Portal (SRP)
 
 A centralized PHP/MySQL portal for submitting, approving, consolidating, and reporting on
@@ -219,3 +220,7 @@ srp/
 * Sessions are restricted; logout destroys the session.
 * For production, also: enable HTTPS, set `session.cookie_secure = 1`, change all seed passwords,
   restrict MySQL user privileges, and configure a real SMTP relay.
+=======
+# srp
+SRPv2
+>>>>>>> 30f289f1608300d6f5b1968174213f14cb929bab
