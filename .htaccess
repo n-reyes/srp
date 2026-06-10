@@ -1,0 +1,8 @@
+# Prevent direct browsing of sensitive folders
+<FilesMatch "\.(sql|md|env|log)$">
+  Require all denied
+</FilesMatch>
+
+# Pretty errors off for dev only
+Options -Indexes
+DirectoryIndex index.php
